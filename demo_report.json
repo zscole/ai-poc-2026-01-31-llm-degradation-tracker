@@ -1,0 +1,103 @@
+{
+  "last_updated": "2026-01-31",
+  "baseline_pass_rate": 75.0,
+  "current_status": {
+    "degradation_detected": true,
+    "daily_pass_rate": 65.0,
+    "confidence_interval": [
+      43.28505102194647,
+      81.88104521320554
+    ],
+    "runs_count": 20
+  },
+  "weekly_trends": [
+    {
+      "period": "Last 7 days",
+      "pass_rate": 71.42857142857143,
+      "total_runs": 140,
+      "degradation": false
+    }
+  ],
+  "all_results": [
+    {
+      "date": "2026-01-22",
+      "pass_rate": 75.0,
+      "ci_lower": 53.12949900419365,
+      "ci_upper": 88.8139947210597,
+      "runs": 20,
+      "passed": 15
+    },
+    {
+      "date": "2026-01-23",
+      "pass_rate": 75.0,
+      "ci_lower": 53.12949900419365,
+      "ci_upper": 88.8139947210597,
+      "runs": 20,
+      "passed": 15
+    },
+    {
+      "date": "2026-01-24",
+      "pass_rate": 75.0,
+      "ci_lower": 53.12949900419365,
+      "ci_upper": 88.8139947210597,
+      "runs": 20,
+      "passed": 15
+    },
+    {
+      "date": "2026-01-25",
+      "pass_rate": 75.0,
+      "ci_lower": 53.12949900419365,
+      "ci_upper": 88.8139947210597,
+      "runs": 20,
+      "passed": 15
+    },
+    {
+      "date": "2026-01-26",
+      "pass_rate": 75.0,
+      "ci_lower": 53.12949900419365,
+      "ci_upper": 88.8139947210597,
+      "runs": 20,
+      "passed": 15
+    },
+    {
+      "date": "2026-01-27",
+      "pass_rate": 70.0,
+      "ci_lower": 48.102322377102055,
+      "ci_upper": 85.45247260310062,
+      "runs": 20,
+      "passed": 14
+    },
+    {
+      "date": "2026-01-28",
+      "pass_rate": 75.0,
+      "ci_lower": 53.12949900419365,
+      "ci_upper": 88.8139947210597,
+      "runs": 20,
+      "passed": 15
+    },
+    {
+      "date": "2026-01-29",
+      "pass_rate": 70.0,
+      "ci_lower": 48.102322377102055,
+      "ci_upper": 85.45247260310062,
+      "runs": 20,
+      "passed": 14
+    },
+    {
+      "date": "2026-01-30",
+      "pass_rate": 70.0,
+      "ci_lower": 48.102322377102055,
+      "ci_upper": 85.45247260310062,
+      "runs": 20,
+      "passed": 14
+    },
+    {
+      "date": "2026-01-31",
+      "pass_rate": 65.0,
+      "ci_lower": 43.28505102194647,
+      "ci_upper": 81.88104521320554,
+      "runs": 20,
+      "passed": 13
+    }
+  ]
+}

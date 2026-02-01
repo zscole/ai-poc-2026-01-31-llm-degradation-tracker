@@ -1,0 +1,40 @@
+{
+  "last_updated": "2026-01-31",
+  "baseline_pass_rate": 100.0,
+  "current_status": {
+    "degradation_detected": false,
+    "daily_pass_rate": 100.0,
+    "confidence_interval": [
+      72.24598312333835,
+      100.0
+    ],
+    "runs_count": 10
+  },
+  "weekly_trends": [],
+  "all_results": [
+    {
+      "date": "2026-01-31",
+      "pass_rate": 100.0,
+      "ci_lower": 72.24598312333835,
+      "ci_upper": 100.0,
+      "runs": 10,
+      "passed": 10
+    },
+    {
+      "date": "2026-01-31",
+      "pass_rate": 100.0,
+      "ci_lower": 72.24598312333835,
+      "ci_upper": 100.0,
+      "runs": 10,
+      "passed": 10
+    },
+    {
+      "date": "2026-01-31",
+      "pass_rate": 100.0,
+      "ci_lower": 72.24598312333835,
+      "ci_upper": 100.0,
+      "runs": 10,
+      "passed": 10
+    }
+  ]
+}
